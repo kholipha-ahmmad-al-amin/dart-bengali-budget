@@ -1,0 +1,14 @@
+{
+  "name": "dart-bengali-budget",
+  "title": "Dart Bengali Budget",
+  "niche": "localized household budget planning with Bengali labels",
+  "target_user": "Bangladeshi households",
+  "primary_skill": "Dart and Flutter UI",
+  "secondary_skills": "localization, charts, input validation",
+  "stack": "Dart, Flutter",
+  "kind": "lang",
+  "workflow": "Enter category amounts and calculate a monthly allocation summary.",
+  "expected_output": "Localized budget summary and remaining balance.",
+  "logic": "budget",
+  "language": "Dart"
+}
